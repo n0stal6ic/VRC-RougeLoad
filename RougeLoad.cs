@@ -23,11 +23,12 @@ public class RougeLoad : EditorWindow {
         _bundle = AssetBundle.LoadFromFile(_path);
         foreach(Object obj in _bundle.LoadAllAssets())
         {
-            //avatar files only have one asset exposed and that is the avatar prefab
+            //Avatar Prefab is the only exposed avatar file
             _object = (GameObject)Instantiate(obj);
             GameObject obj2 = new GameObject();
         }
     }
 
     
+
 }
